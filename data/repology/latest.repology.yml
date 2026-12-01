@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: tproxy-bin
+  binname: tproxy-bin
+  visiblename: tproxy-bin
+  version: 0.9.2
+  origversion: 0.9.2-1
+  status: newest
+  summary: A cli tool to proxy and analyze TCP connections
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
 - repo: homebrew
   srcname: tproxy
   visiblename: tproxy
