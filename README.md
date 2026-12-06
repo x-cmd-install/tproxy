@@ -38,7 +38,7 @@ Total: **1,755** lines of code across **30** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,711 · **Forks**: 256 · **Open issues**: 9 · **Contributors**: 13
+- **Stars**: 3,712 · **Forks**: 256 · **Open issues**: 9 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **1,755** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-06 | 0 | 2 | 4 | 0 | 0 | 2 |
-| 90d | 2026-09-06 | 0 | 2 | 4 | 0 | 0 | 2 |
-| last180d | 2026-06-08 | 0 | 2 | 4 | 0 | 0 | 2 |
-| 360d | 2025-12-10 | 1 | 13 | 4 | 0 | 0 | 14 |
-| last720d | 2024-12-15 | 3 | 38 | 4 | 0 | 1 | 38 |
+| 30d | 2026-11-06 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last60d | 2026-10-07 | 0 | 2 | 4 | 0 | 0 | 2 |
+| 90d | 2026-09-07 | 0 | 2 | 4 | 0 | 0 | 2 |
+| last180d | 2026-06-09 | 0 | 2 | 4 | 0 | 0 | 2 |
+| 360d | 2025-12-11 | 1 | 13 | 4 | 0 | 0 | 12 |
+| last720d | 2024-12-16 | 3 | 38 | 4 | 0 | 1 | 38 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for tproxy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:40:13Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:33:10Z._
