@@ -38,7 +38,7 @@ Total: **1,755** lines of code across **30** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,712 · **Forks**: 256 · **Open issues**: 9 · **Contributors**: 13
+- **Stars**: 3,712 · **Forks**: 255 · **Open issues**: 9 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **1,755** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-11 | 0 | 2 | 4 | 0 | 0 | 2 |
-| 90d | 2026-09-11 | 0 | 2 | 4 | 0 | 0 | 2 |
-| last180d | 2026-06-13 | 0 | 2 | 4 | 0 | 0 | 2 |
-| 360d | 2025-12-15 | 1 | 12 | 4 | 0 | 0 | 12 |
-| last720d | 2024-12-20 | 3 | 37 | 4 | 0 | 1 | 38 |
+| 30d | 2026-11-11 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last60d | 2026-10-12 | 0 | 2 | 4 | 0 | 0 | 2 |
+| 90d | 2026-09-12 | 0 | 2 | 4 | 0 | 0 | 2 |
+| last180d | 2026-06-14 | 0 | 2 | 4 | 0 | 0 | 2 |
+| 360d | 2025-12-16 | 1 | 12 | 4 | 0 | 0 | 12 |
+| last720d | 2024-12-21 | 3 | 37 | 4 | 0 | 1 | 38 |
 
 ## Release assets
 
@@ -72,15 +72,6 @@ Total: **1,755** lines of code across **30** files in the top 5 languages.
 | [tproxy-v0.9.2-windows-arm64.zip](https://github.com/kevwan/tproxy/releases/download/v0.9.2/tproxy-v0.9.2-windows-arm64.zip) | 3.6 MiB | `native/win/arm64` |
 | [tproxy-v0.9.2-windows-arm64.zip.md5](https://github.com/kevwan/tproxy/releases/download/v0.9.2/tproxy-v0.9.2-windows-arm64.zip.md5) | 33 B | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/tproxy). **6** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.9.2` | ✅ latest |
-| Nix unstable | `0.9.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for tproxy lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tproxy` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +81,4 @@ Install metadata for tproxy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:22:07Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:13:23Z._

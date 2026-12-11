@@ -38,7 +38,7 @@ x install tproxy
 
 ## 流行度
 
-- **Star**: 3,712 · **Fork**: 256 · **开放 issue**: 9 · **贡献者**: 13
+- **Star**: 3,712 · **Fork**: 255 · **开放 issue**: 9 · **贡献者**: 13
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install tproxy
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-11 | 0 | 2 | 4 | 0 | 0 | 2 |
-| 90d | 2026-09-11 | 0 | 2 | 4 | 0 | 0 | 2 |
-| last180d | 2026-06-13 | 0 | 2 | 4 | 0 | 0 | 2 |
-| 360d | 2025-12-15 | 1 | 12 | 4 | 0 | 0 | 12 |
-| last720d | 2024-12-20 | 3 | 37 | 4 | 0 | 1 | 38 |
+| 30d | 2026-11-11 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last60d | 2026-10-12 | 0 | 2 | 4 | 0 | 0 | 2 |
+| 90d | 2026-09-12 | 0 | 2 | 4 | 0 | 0 | 2 |
+| last180d | 2026-06-14 | 0 | 2 | 4 | 0 | 0 | 2 |
+| 360d | 2025-12-16 | 1 | 12 | 4 | 0 | 0 | 12 |
+| last720d | 2024-12-21 | 3 | 37 | 4 | 0 | 1 | 38 |
 
 ## Release 资产
 
@@ -72,15 +72,6 @@ x install tproxy
 | [tproxy-v0.9.2-windows-arm64.zip](https://github.com/kevwan/tproxy/releases/download/v0.9.2/tproxy-v0.9.2-windows-arm64.zip) | 3.6 MiB | `native/win/arm64` |
 | [tproxy-v0.9.2-windows-arm64.zip.md5](https://github.com/kevwan/tproxy/releases/download/v0.9.2/tproxy-v0.9.2-windows-arm64.zip.md5) | 33 B | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/tproxy) 上共有 **10** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.9.2` | ✅ latest |
-| Nix unstable | `0.9.2` | ✅ latest |
-
 ## 改进这些数据
 
 tproxy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tproxy` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +81,4 @@ tproxy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:22:07Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:13:24Z._
