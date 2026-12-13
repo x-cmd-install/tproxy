@@ -48,12 +48,12 @@ Total: **1,755** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-13 | 0 | 2 | 4 | 0 | 0 | 2 |
-| 90d | 2026-09-13 | 0 | 2 | 4 | 0 | 0 | 2 |
-| last180d | 2026-06-15 | 0 | 2 | 4 | 0 | 0 | 2 |
-| 360d | 2025-12-17 | 1 | 12 | 4 | 0 | 0 | 12 |
-| last720d | 2024-12-22 | 3 | 37 | 4 | 0 | 1 | 38 |
+| 30d | 2026-11-13 | 0 | 1 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 2 | 4 | 0 | 0 | 2 |
+| 90d | 2026-09-14 | 0 | 2 | 4 | 0 | 0 | 2 |
+| last180d | 2026-06-16 | 0 | 2 | 4 | 0 | 0 | 2 |
+| 360d | 2025-12-18 | 1 | 12 | 4 | 0 | 0 | 12 |
+| last720d | 2024-12-23 | 3 | 37 | 4 | 0 | 1 | 38 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for tproxy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:03:12Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:26:50Z._
